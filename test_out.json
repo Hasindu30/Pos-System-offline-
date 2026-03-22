@@ -1,0 +1,146 @@
+[
+  {
+    "id": 1,
+    "transaction_id": 1,
+    "product_id": 1,
+    "product_name": "Sample Tea",
+    "quantity": 1,
+    "price": 100
+  },
+  {
+    "id": 2,
+    "transaction_id": 2,
+    "product_id": 2,
+    "product_name": "Sample Curry",
+    "quantity": 6,
+    "price": 350
+  },
+  {
+    "id": 3,
+    "transaction_id": 3,
+    "product_id": 1,
+    "product_name": "Sample Tea",
+    "quantity": 1,
+    "price": 100
+  },
+  {
+    "id": 4,
+    "transaction_id": 4,
+    "product_id": 2,
+    "product_name": "Sample Curry",
+    "quantity": 1,
+    "price": 350
+  },
+  {
+    "id": 5,
+    "transaction_id": 5,
+    "product_id": 3,
+    "product_name": "toffe",
+    "quantity": 1,
+    "price": 10
+  },
+  {
+    "id": 6,
+    "transaction_id": 6,
+    "product_id": 1,
+    "product_name": "Sample Tea",
+    "quantity": 1,
+    "price": 100
+  },
+  {
+    "id": 7,
+    "transaction_id": 6,
+    "product_id": 3,
+    "product_name": "toffe",
+    "quantity": 1,
+    "price": 10
+  },
+  {
+    "id": 8,
+    "transaction_id": 6,
+    "product_id": 2,
+    "product_name": "Sample Curry",
+    "quantity": 1,
+    "price": 350
+  },
+  {
+    "id": 9,
+    "transaction_id": 6,
+    "product_id": 4,
+    "product_name": "cecce",
+    "quantity": 1,
+    "price": 122
+  },
+  {
+    "id": 10,
+    "transaction_id": 7,
+    "product_id": 1,
+    "product_name": "Sample Tea",
+    "quantity": 1,
+    "price": 100
+  },
+  {
+    "id": 11,
+    "transaction_id": 8,
+    "product_id": "custom-1774120115669",
+    "product_name": "nana",
+    "quantity": 1,
+    "price": 200
+  },
+  {
+    "id": 12,
+    "transaction_id": 8,
+    "product_id": 3,
+    "product_name": "toffe",
+    "quantity": 1,
+    "price": 10
+  },
+  {
+    "id": 13,
+    "transaction_id": 9,
+    "product_id": "custom-1774120232719",
+    "product_name": "kk",
+    "quantity": 1,
+    "price": 20
+  },
+  {
+    "id": 14,
+    "transaction_id": 9,
+    "product_id": 1,
+    "product_name": "Sample Tea",
+    "quantity": 1,
+    "price": 100
+  },
+  {
+    "id": 15,
+    "transaction_id": 9,
+    "product_id": 3,
+    "product_name": "toffe",
+    "quantity": 1,
+    "price": 10
+  },
+  {
+    "id": 16,
+    "transaction_id": 9,
+    "product_id": 5,
+    "product_name": "eddeffeww",
+    "quantity": 1,
+    "price": 111
+  },
+  {
+    "id": 17,
+    "transaction_id": 9,
+    "product_id": 6,
+    "product_name": "llmlm",
+    "quantity": 1,
+    "price": 120
+  },
+  {
+    "id": 18,
+    "transaction_id": 10,
+    "product_id": 3,
+    "product_name": "toffe",
+    "quantity": 1,
+    "price": 10
+  }
+]
